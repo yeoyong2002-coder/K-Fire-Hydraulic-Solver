@@ -3,7 +3,7 @@
 
 **스프링클러 설비 수리계산 프로그램 | Sprinkler System Hydraulic Calculation Software**
 
-[![Download](https://img.shields.io/badge/Download-v7.7.1-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v7.7.2-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
 [![YouTube](https://img.shields.io/badge/YouTube-매뉴얼-red?style=for-the-badge)](https://www.youtube.com/watch?v=O6e3KqmXO40&list=PLJIPkrm6MfQk)
 [![Blog](https://img.shields.io/badge/Blog-소개글-orange?style=for-the-badge)](https://firesafety.tistory.com/180)
 
@@ -11,7 +11,7 @@
 
 ## 다운로드 | Download
 
-**[최신 버전 다운로드 (v7.7.1)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
+**[최신 버전 다운로드 (v7.7.2)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
 
 ## 사용자 매뉴얼 | User Manual
 
@@ -53,7 +53,20 @@ Files created in versions prior to V2.4.2 may not be compatible, or the fittings
 
 ## 버전별 주요 업그레이드 내역 | Version History
 
-### V7.7.1 (최신 | Latest)
+### V7.7.2 (최신 | Latest)
+
+- 여러 대의 펌프 중 밸브가 잠긴 펌프가 있는 경우 설계용량 계산에서 유량과 압력이 잘못 계산될 수 있던 오류 수정
+- 승압 펌프 곡선의 운전점 표시 개선
+- 물도달시간 계산에서 한계 유속 이하에서 예상 이송시간 개선
+- 펌프 라이브러리 저장·덮어쓰기 편의성 개선
+- 버그 수정 및 사용자 편의성 개선
+- Fixed an error where flow and pressure could be miscalculated in the design demand calculation when one of several pumps has a closed valve
+- Improved the operating point display on booster pump curves
+- Improved the estimated transit time below the critical velocity in water delivery time calculations
+- Easier saving and overwriting in the pump library
+- Bug fixes and improved usability
+
+### V7.7.1
 
 - 배관 회전과 각도 구현을 간단하게 할 수 있도록 기능 개선
 - Rotating pipes and setting their angles is now simpler
