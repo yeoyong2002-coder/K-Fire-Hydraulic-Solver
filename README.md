@@ -3,7 +3,7 @@
 
 **스프링클러 설비 수리계산 프로그램 | Sprinkler System Hydraulic Calculation Software**
 
-[![Download](https://img.shields.io/badge/Download-v7.7.2-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v7.8.0-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
 [![YouTube](https://img.shields.io/badge/YouTube-매뉴얼-red?style=for-the-badge)](https://www.youtube.com/watch?v=O6e3KqmXO40&list=PLJIPkrm6MfQk)
 [![Blog](https://img.shields.io/badge/Blog-소개글-orange?style=for-the-badge)](https://firesafety.tistory.com/180)
 
@@ -11,7 +11,7 @@
 
 ## 다운로드 | Download
 
-**[최신 버전 다운로드 (v7.7.2)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
+**[최신 버전 다운로드 (v7.8.0)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
 
 ## 사용자 매뉴얼 | User Manual
 
@@ -53,7 +53,24 @@ Files created in versions prior to V2.4.2 may not be compatible, or the fittings
 
 ## 버전별 주요 업그레이드 내역 | Version History
 
-### V7.7.2 (최신 | Latest)
+### V7.8.0 (최신 | Latest)
+
+- 계산 결과 및 보고서 요약이 쉽게 이해되도록 내용과 디자인 개선
+- 산출내역서 자동 출력 기능 추가 (도면의 물량과 노무비를 엑셀로 저장)
+- 배관구경 자동설정 정밀도 개선
+- 배관 유속 색의 기준값 표시 및 유저 설정 기능 추가
+- 감압밸브 설치 시 특정 조건에서의 계산 오류 수정
+- 부동액 계산의 점도 적용 오류를 수정하여 압력 계산 정확도 개선
+- 버그 수정 및 사용자 편의성 개선
+- Improved the content and design of calculation results and report summaries for easier understanding
+- Added automatic Quantity & Labor Estimate output (saves drawing quantities and labor to Excel)
+- Improved the precision of automatic pipe sizing
+- Added a display of the velocity limits for pipe colors, with user-defined settings
+- Fixed a calculation error under certain conditions when a pressure reducing valve is installed
+- Fixed how viscosity is applied in antifreeze calculations, improving pressure accuracy
+- Bug fixes and improved usability
+
+### V7.7.2
 
 - 여러 대의 펌프 중 밸브가 잠긴 펌프가 있는 경우 설계용량 계산에서 유량과 압력이 잘못 계산될 수 있던 오류 수정
 - 승압 펌프 곡선의 운전점 표시 개선
