@@ -3,7 +3,7 @@
 
 **스프링클러 설비 수리계산 프로그램 | Sprinkler System Hydraulic Calculation Software**
 
-[![Download](https://img.shields.io/badge/Download-v7.8.0-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v7.8.1-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
 [![YouTube](https://img.shields.io/badge/YouTube-매뉴얼-red?style=for-the-badge)](https://www.youtube.com/watch?v=O6e3KqmXO40&list=PLJIPkrm6MfQk)
 [![Blog](https://img.shields.io/badge/Blog-소개글-orange?style=for-the-badge)](https://firesafety.tistory.com/180)
 
@@ -11,7 +11,7 @@
 
 ## 다운로드 | Download
 
-**[최신 버전 다운로드 (v7.8.0)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
+**[최신 버전 다운로드 (v7.8.1)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
 
 ## 사용자 매뉴얼 | User Manual
 
@@ -53,7 +53,14 @@ Files created in versions prior to V2.4.2 may not be compatible, or the fittings
 
 ## 버전별 주요 업그레이드 내역 | Version History
 
-### V7.8.0 (최신 | Latest)
+### V7.8.1 (최신 | Latest)
+
+- 설치파일과 프로그램에 회사 디지털 서명 적용 (설치할 때 게시자 이름으로 회사명 표시)
+- 기능과 계산 결과는 v7.8.0과 동일
+- Added the company's digital signature to the installer and program (the company name is now shown as the publisher during installation)
+- Features and calculation results are the same as v7.8.0
+
+### V7.8.0
 
 - 계산 결과 및 보고서 요약이 쉽게 이해되도록 내용과 디자인 개선
 - 산출내역서 자동 출력 기능 추가 (도면의 물량과 노무비를 엑셀로 저장)
