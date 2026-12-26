@@ -3,7 +3,7 @@
 
 **스프링클러 설비 수리계산 프로그램 | Sprinkler System Hydraulic Calculation Software**
 
-[![Download](https://img.shields.io/badge/Download-v7.8.1-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v8.0.0-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
 [![YouTube](https://img.shields.io/badge/YouTube-매뉴얼-red?style=for-the-badge)](https://www.youtube.com/watch?v=O6e3KqmXO40&list=PLJIPkrm6MfQk)
 [![Blog](https://img.shields.io/badge/Blog-소개글-orange?style=for-the-badge)](https://firesafety.tistory.com/180)
 
@@ -11,7 +11,7 @@
 
 ## 다운로드 | Download
 
-**[최신 버전 다운로드 (v7.8.1)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
+**[최신 버전 다운로드 (v8.0.0)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
 
 ## 사용자 매뉴얼 | User Manual
 
@@ -53,7 +53,22 @@ Files created in versions prior to V2.4.2 may not be compatible, or the fittings
 
 ## 버전별 주요 업그레이드 내역 | Version History
 
-### V7.8.1 (최신 | Latest)
+### V8.0.0 (최신 | Latest)
+
+- 계산결과를 직관적이고 더 쉽게 이해하도록 그래픽 디자인 방식으로 개선
+- 설계용량이 각각 다른 구역을 모두 만족하는 펌프 선정 기능 (NFPA N185양식 작성법)
+- 배관과 부속류 최대 구경을 DN600까지 확대함
+- 펌프 흡입압력이 -0.5 bar보다 낮으면 계산을 멈추고 안내
+- 버그 수정 및 사용자 편의성 개선 (최근 도면 열기, 미니맵 옮기기 등)
+- 이 버전에서 저장한 도면은 v7.8.1 이하에서 열리지 않습니다
+- Calculation results are now shown graphically, making them more intuitive and easier to understand
+- Added pump selection that satisfies every zone when each has a different design demand (plotted on the NFPA N^1.85 graph format)
+- Extended the maximum size of pipes and fittings to DN600
+- If the pump suction pressure is below -0.5 bar, the calculation stops and explains why
+- Bug fixes and improved usability (recent drawings, movable minimap, etc.)
+- Drawings saved in this version cannot be opened in v7.8.1 or earlier
+
+### V7.8.1
 
 - 설치파일과 프로그램에 회사 디지털 서명 적용 (설치할 때 게시자 이름으로 회사명 표시)
 - 기능과 계산 결과는 v7.8.0과 동일
