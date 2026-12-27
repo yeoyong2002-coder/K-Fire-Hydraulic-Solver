@@ -3,7 +3,7 @@
 
 **스프링클러 설비 수리계산 프로그램 | Sprinkler System Hydraulic Calculation Software**
 
-[![Download](https://img.shields.io/badge/Download-v8.0.0-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
+[![Download](https://img.shields.io/badge/Download-v8.1.0-blue?style=for-the-badge)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)
 [![사용법 강좌](https://img.shields.io/badge/홈페이지-사용법_강좌-red?style=for-the-badge)](https://kfsl.kr/tutorial/)
 [![Blog](https://img.shields.io/badge/Blog-소개글-orange?style=for-the-badge)](https://firesafety.tistory.com/180)
 
@@ -11,7 +11,7 @@
 
 ## 다운로드 | Download
 
-**[최신 버전 다운로드 (v8.0.0)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
+**[최신 버전 다운로드 (v8.1.0)](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver/releases/latest)**
 
 ## 사용자 매뉴얼 | User Manual
 
@@ -53,7 +53,18 @@ Files created in versions prior to V2.4.2 may not be compatible, or the fittings
 
 ## 버전별 주요 업그레이드 내역 | Version History
 
-### V8.0.0 (최신 | Latest)
+### V8.1.0 (최신 | Latest)
+
+- 계산 결과보기 그래픽 화면에서 배관·밸브·펌프·수조를 바로 수정하고 재계산할 수 있도록 개선
+- DB 규칙 변경: 기본 배관 3종(KSD3507·KSD3562·NFPA STD#40), NFPA 표의 부속 등가길이, 기본 스프링클러헤드, NFSC K80 배관구경 기준은 프로그램 기본값으로 고정하고, 나머지는 유저가 추가·수정·삭제할 수 있음 (DB 초기화 메뉴는 없앴으며, 프로그램 기본값에 해당하는 DB를 수정하여 사용했다면 수정 전 값으로 돌아감)
+- 오리피스 손실계수를 최대 10,000으로 제한하던 것을 해제 (배관구경의 약 1/8보다 작은 오리피스가 있는 기존 도면은 압력강하가 커지고 유량이 줄어들 수 있음)
+- 버그 수정 및 사용자 편의성 개선
+- Pipes, valves, pumps and tanks can now be edited directly in the graphical results view and recalculated right away
+- Library rules changed: the 3 default pipe standards (KSD3507, KSD3562, NFPA STD#40), the fitting equivalent lengths in the NFPA table, the default sprinklers and the NFSC K80 pipe sizing rule are now fixed to the program defaults; everything else can be added, edited or deleted (the library reset menu has been removed, and if you had edited any of the fixed default data, it returns to its original values)
+- Removed the 10,000 upper limit on the orifice loss coefficient (in existing drawings with orifices smaller than about 1/8 of the pipe diameter, the pressure drop may increase and the flow may decrease)
+- Bug fixes and improved usability
+
+### V8.0.0
 
 - 계산결과를 직관적이고 더 쉽게 이해하도록 그래픽 디자인 방식으로 개선
 - 설계용량이 다른 각각의 구역을 모두 만족하는 펌프 선정 기능 (NFPA N185양식 작성법)
